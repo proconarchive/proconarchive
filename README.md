@@ -6,9 +6,9 @@
 
 [Roblox zone community](https://t.me/robloxzonecommunity) ⋚︎ [telegram](https://t.me/m/HlTUl0ysNTli)ㅤ
         
-Я являюсь 2 владельцем нхрз и могу ответить на рабочие вопросы если такие возникли. Я открыт к общению и я не против найти пару лишних знакомств. 
+Я могу ответить на вопросы касаемо работы каналов, газеты и так далее. 
 <div align="center"> 
-C+H DNC 
+C+H DNC OFFTAB 
 <!--
 **proconarchive/proconarchive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
