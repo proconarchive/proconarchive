@@ -4,7 +4,7 @@
   
 ![](https://komarev.com/ghpvc/?username=proconarchive&color=grey&style=for-the-badge)
 
-[Roblox zone community](https://t.me/robloxzonecommunity) ⋚︎ [telegram](https://t.me/m/HlTUl0ysNTli)ㅤ
+[Roblox zone community](https://t.me/robloxzonecommunity) ㅤ
         
 Я могу ответить на вопросы касаемо работы каналов, газеты и так далее. 
 <div align="center"> 
