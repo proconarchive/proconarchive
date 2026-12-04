@@ -4,9 +4,11 @@
   
 ![](https://komarev.com/ghpvc/?username=proconarchive&color=grey&style=for-the-badge)
 
-потомㅤ⋚︎ㅤ[telegram](https://t.me/m/HlTUl0ysNTli)ㅤ
+[Roblox zone community](https://t.me/robloxzonecommunity) ⋚︎ [telegram](https://t.me/m/HlTUl0ysNTli)ㅤ
         
-Ты мне это мозги не это самое
+Я являюсь 2 владельцем нхрз и могу ответить на рабочие вопросы если такие возникли. 
+<div align="center"> 
+C+H
 <!--
 **proconarchive/proconarchive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
