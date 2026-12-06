@@ -6,9 +6,11 @@
 
 [Roblox zone community](https://t.me/robloxzonecommunity) ㅤ
         
-Я могу ответить на вопросы касаемо работы каналов, газеты и так далее. 
 <div align="center"> 
-C+H DNC OFFTAB 
+   i'm open to making new friends, but only if you catch my interest.
+  <div align="center"> 
+
+    C+H DNC OFFTAB 
 <!--
 **proconarchive/proconarchive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
