@@ -7,11 +7,11 @@
 [Roblox zone community](https://t.me/robloxzonecommunity) ㅤ
         
 <div align="center"> 
-   i'm open to making new friends, but only if you catch my interest.
+   
   <div align="center"> 
 
-    C+H DNC OFFTAB 
-<!--
+     ESTP Sx8w9sp7sx2 VFEL SEE Phlegmatic. 16 arcana, aquarius B-day 02.03. 18 yo.
+<!-- 
 **proconarchive/proconarchive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
