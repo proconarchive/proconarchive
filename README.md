@@ -2,7 +2,7 @@
 
 # <img width="1000" height="300" alt=image src="https://i.postimg.cc/63pzNJh8/photo-2026-12-05-00-14-20.jpg">
   
-![](https://komarev.com/ghpvc/?username=proconarchive&color=grey&style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=proconarchive&color=grey&style=for-the-badge&base=10000)
 
 [Roblox zone community](https://t.me/robloxzonecommunity) ㅤ
         
