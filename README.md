@@ -1,18 +1,17 @@
 <div align="center"> 
-
-# <img width="1000" height="300" alt=image src="https://i.postimg.cc/63pzNJh8/photo-2026-12-05-00-14-20.jpg">
   
 ![](https://komarev.com/ghpvc/?username=proconarchive&color=grey&style=for-the-badge&base=10000)
 
-[Roblox zone community](https://t.me/robloxzonecommunity) ㅤ
-        
-<div align="center"> 
+ <img width="1000" height="300" alt=image src="https://i.postimg.cc/63pzNJh8/photo-2026-12-05-00-14-20.jpg"> 
+ <div align="center"> 
+ C+H | DNC | OFFTAB
    
-  <div align="center"> 
+   
 
-     ESTP Sx8w9sp7sx2 VFEL SEE Phlegmatic. 16 arcana, aquarius B-day 02.03. 18 yo.
+     ESTP Sx8w9sp7sx2 VFEL SEE Phlegmatic. 16 arcana, aquarius B-day 02.03. 18 yo.  ㅤ
 <!-- 
 **proconarchive/proconarchive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 Here are some ideas to get you started:
 
