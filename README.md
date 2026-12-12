@@ -5,12 +5,9 @@
  <img width="1000" height="300" alt=image src="https://i.postimg.cc/63pzNJh8/photo-2026-12-05-00-14-20.jpg"> 
  <div align="center"> 
 <header>
-      <h3> DISRUPT DEGRADE & DEVASTATE </h3> 
+      <h3> DISRUUUUPT DEGRAAAADE & DEVASTAAATE!!!!!!!! </h3> 
     <nav id="menu1">
-   
-   
-
-     ESTP Sx8w9sp7sx2 VFEL SEE Phlegmatic. 16 arcana, aquarius B-day 02.03. 18 yo.  ㅤ
+ <h3>  https://t.me/robloxzonecommunity <h3> 
 <!-- 
 **proconarchive/proconarchive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
