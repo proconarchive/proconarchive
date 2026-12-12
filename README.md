@@ -7,19 +7,12 @@
 <header>
       <h3> DISRUUUUPT DEGRAAAADE & DEVASTAAATE!!!!!!!! </h3> 
     <nav id="menu1">
- <h3>  https://t.me/robloxzonecommunity <h3> 
-<!-- 
-**proconarchive/proconarchive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ <h3> https://t.me/robloxzonecommunity <h3> 
+</p> 
+  <img src = "https://i.postimg.cc/j5rmJDmy/photo-2026-12-12-11-59-45.jpg" width="170" alt="Logo" draggable="false">
+
+     
+
+     
 
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
