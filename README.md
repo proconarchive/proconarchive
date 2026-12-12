@@ -5,7 +5,7 @@
  <img width="1000" height="300" alt=image src="https://i.postimg.cc/63pzNJh8/photo-2026-12-05-00-14-20.jpg"> 
  <div align="center"> 
 <header>
-      <h3> DISRUUUUPT DEGRAAAADE & DEVASTAAATE!!!!!!!! </h3> 
+      <h3> DISRUPT DEGRADE & DEVASTATE  </h3> 
     <nav id="menu1">
  <h3> https://t.me/robloxzonecommunity <h3> 
 </p> 
