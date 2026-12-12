@@ -10,7 +10,7 @@
  <h3> https://t.me/robloxzonecommunity <h3> 
 </p> 
   <img src = "https://i.postimg.cc/j5rmJDmy/photo-2026-12-12-11-59-45.jpg" width="170" alt="Logo" draggable="false">
-<header>]
+<header>
 <h4> KMFDM - READY TO BLOW <h4> 
      
 
